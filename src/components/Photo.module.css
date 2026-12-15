@@ -1,0 +1,38 @@
+.frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--charcoal-raised);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.frame[data-tone="mid"] {
+  background: #55615a;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.placeholder {
+  padding: 16px;
+  text-align: center;
+  font-size: 15px;
+  color: #a3aca6;
+}
+
+.frame[data-tone="mid"] .placeholder {
+  color: #e6e9e7;
+}
+
+.frame[data-align="start"] {
+  justify-content: flex-start;
+  padding-left: 8%;
+}
+
+.frame[data-align="end"] {
+  justify-content: flex-end;
+  padding-right: 8%;
+}

@@ -1,0 +1,71 @@
+.footer {
+  background: var(--charcoal-deep);
+}
+
+.inner {
+  padding-block: clamp(64px, 8vw, 88px) 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wordmark {
+  font-weight: 800;
+  font-variation-settings: "wdth" 118;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.1;
+}
+
+.tagline {
+  font-size: 18px;
+  color: var(--yellow);
+}
+
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted-on-dark);
+}
+
+/* Each link and line is a full 44px tall, so they're easy to tap. */
+.columns > * > * {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.columns > * {
+  display: flex;
+  flex-direction: column;
+}
+
+.columns a:hover {
+  color: var(--yellow);
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 14px;
+  color: var(--faint-on-dark);
+}

@@ -1,0 +1,101 @@
+.compare {
+  position: relative;
+  aspect-ratio: 16 / 8;
+  overflow: hidden;
+  user-select: none;
+  background: var(--charcoal-raised);
+}
+
+/* Both photos fill the frame exactly, whatever ratio the frame has. */
+.layer {
+  position: absolute !important;
+  inset: 0;
+}
+
+.after {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--yellow);
+  pointer-events: none;
+}
+
+.handle {
+  position: absolute;
+  top: 50%;
+  left: var(--pos);
+  transform: translate(-50%, -50%);
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--charcoal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.tag {
+  position: absolute;
+  bottom: 18px;
+  padding: 7px 12px;
+  background: var(--charcoal);
+  font-size: 14px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.tagAfter {
+  left: 18px;
+}
+
+.tagBefore {
+  right: 18px;
+}
+
+.range {
+  position: absolute;
+  inset: 0;
+}
+
+.range input {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  /* On phones, an up/down swipe over the photo still scrolls the page; sideways drags move the slider. */
+  touch-action: pan-y;
+}
+
+.range:has(input:focus-visible) ~ .handle,
+.compare:has(input:focus-visible) .handle {
+  outline: 3px solid var(--white);
+  outline-offset: 3px;
+}
+
+.caption {
+  margin-top: 24px;
+  font-size: 16px;
+  color: var(--muted-on-dark);
+}
+
+.caption strong {
+  color: var(--white);
+}
+
+@media (max-width: 640px) {
+  .compare {
+    aspect-ratio: 4 / 5;
+  }
+}

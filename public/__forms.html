@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Forms</title></head>
+  <body>
+    <!-- Netlify reads this file at deploy time to register the quote form. Keep the fields in step with src/components/QuoteForm.tsx. -->
+    <form name="quote" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>
+      <input type="hidden" name="form-name" value="quote">
+      <input name="bot-field">
+      <input name="name"><input name="phone"><input name="email"><input name="suburb">
+      <input name="service"><textarea name="details"></textarea>
+      <input type="file" name="photos" multiple>
+    </form>
+  </body>
+</html>

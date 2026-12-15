@@ -1,0 +1,154 @@
+/* Shared section layout */
+.section {
+  padding-block: var(--section-y);
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: clamp(36px, 5vw, 60px);
+}
+
+.intro {
+  max-width: 42ch;
+  font-size: 17px;
+  color: var(--muted-on-dark);
+}
+
+:global(.light) .intro {
+  color: var(--muted-on-light);
+}
+
+/* About */
+.about {
+  padding-top: calc(var(--section-y) + 20px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(32px, 5vw, 64px);
+}
+
+.aboutTitle {
+  flex: 1 1 380px;
+}
+
+.aboutBody {
+  flex: 1 1 460px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.aboutLede {
+  max-width: 56ch;
+  font-size: clamp(18px, 1.5vw, 21px);
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 28px 32px;
+}
+
+.values div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 3px solid var(--charcoal);
+}
+
+.values dt {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.values dd {
+  font-size: 16px;
+  color: var(--muted-on-light);
+}
+
+/* Process */
+.steps {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  border-top: 3px solid var(--charcoal);
+}
+
+.step {
+  padding: 22px 28px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stepNumber {
+  font-weight: 800;
+  font-variation-settings: "wdth" 62;
+  font-size: 72px;
+  line-height: 1;
+}
+
+.stepTitle {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.stepText {
+  font-size: 16px;
+  color: var(--muted-on-light);
+}
+
+@media (max-width: 640px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .step {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    column-gap: 18px;
+    row-gap: 4px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line-on-light);
+  }
+  .step:last-child {
+    border-bottom: 0;
+  }
+  .stepNumber {
+    grid-row: span 2;
+    font-size: 48px;
+  }
+}
+
+/* Review */
+.review {
+  background: var(--charcoal-deep);
+}
+
+.reviewInner {
+  max-width: 980px;
+  margin-inline: auto;
+  padding: var(--section-y) var(--gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.quote {
+  font-weight: 500;
+  font-variation-settings: "wdth" 85;
+  font-size: clamp(26px, 3.2vw, 44px);
+  line-height: 1.25;
+  text-indent: -0.4em;
+}
+
+.cite {
+  font-size: 17px;
+  color: var(--muted-on-dark);
+}
