@@ -7,6 +7,7 @@ import { Projects } from "@/components/Projects";
 import { Reviews } from "@/components/Reviews";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Footer } from "@/components/Footer";
+import { HeadingReveal } from "@/components/HeadingReveal";
 import { business } from "@/content/site";
 
 const jsonLd = {
@@ -37,6 +38,7 @@ export default function Home() {
         <QuoteForm />
       </main>
       <Footer />
+      <HeadingReveal />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
   );

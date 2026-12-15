@@ -8,7 +8,15 @@ export function Hero() {
     <section id="top" className={styles.hero}>
       <div className={`container ${styles.grid}`}>
         <div className={styles.copy}>
-          <h1 className={`display ${styles.title}`}>Built with precision. Maintained with care.</h1>
+          <h1 className={`display ${styles.title}`}>
+            <span className={styles.line}>
+              <span className={styles.mark}>Built with</span> precision.
+            </span>{" "}
+            <span className={styles.line}>Maintained</span>{" "}
+            <span className={styles.line}>
+              with <span className={styles.mark}>care.</span>
+            </span>
+          </h1>
           <p className={styles.lede}>
             Carpentry, roofing, painting, tiling, paving and the small repairs in between, for homes across Perth.
           </p>

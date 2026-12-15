@@ -64,16 +64,17 @@
   padding-left: 5px;
 }
 
+/* Centred on the 70 mark (its number is left out), in the same narrow cut as the headlines. */
 .imprint {
   position: absolute;
-  left: calc(var(--cm) * 6.4);
+  left: calc(var(--cm) * 7);
   bottom: 14%;
-  padding: 0 14px;
-  background: var(--yellow);
+  transform: translateX(-50%);
+  white-space: nowrap;
   color: var(--charcoal);
-  font-weight: 900;
-  font-variation-settings: "wdth" 125;
-  font-size: clamp(12px, 1vw, 15px);
+  font-weight: 800;
+  font-variation-settings: "wdth" 68;
+  font-size: clamp(16px, 1.45vw, 21px);
   line-height: 1;
 }
 

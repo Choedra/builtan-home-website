@@ -6,12 +6,19 @@ export function Process() {
     <section id="process" className="light">
       <div className={`container ${s.section}`}>
         <div className={s.head}>
-          <h2 className="display display-section">How a job runs</h2>
+          <h2 className="display display-section">
+          <span className="reveal-line">How a job runs</span>
+        </h2>
           <p className={s.intro}>Every job follows the same 5 steps, so you always know where yours is up to.</p>
         </div>
-        <ol className={s.steps}>
+        <ol className={s.steps} data-reveal-target>
           {steps.map((step, i) => (
-            <li key={step.title} className={s.step}>
+            <li
+              key={step.title}
+              className={s.step}
+              data-reveal-target
+              style={{ "--i": i } as React.CSSProperties}
+            >
               <span className={s.stepNumber} aria-hidden="true">
                 {i + 1}
               </span>

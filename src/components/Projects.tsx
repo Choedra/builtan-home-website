@@ -14,7 +14,9 @@ export function Projects() {
   return (
     <section id="projects" className={`container ${s.section}`}>
       <div className={s.head}>
-        <h2 className="display display-section">Before and after</h2>
+        <h2 className="display display-section">
+          <span className="reveal-line">Before and after</span>
+        </h2>
         <p className={s.intro}>Drag across the photo to compare. Every job shown here is one of ours.</p>
       </div>
 

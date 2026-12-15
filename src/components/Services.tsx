@@ -23,7 +23,9 @@ export function Services() {
   return (
     <section id="services" className={`container ${s.section}`}>
       <div className={s.head}>
-        <h2 className="display display-section">What we do</h2>
+        <h2 className="display display-section">
+          <span className="reveal-line">What we do</span>
+        </h2>
         <p className={s.intro}>Not sure which one you need? Describe the job in the quote form and we’ll sort it out.</p>
       </div>
 

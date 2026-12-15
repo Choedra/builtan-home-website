@@ -18,12 +18,56 @@
   gap: 28px;
   /* Leaves room above the tape, which overlaps the bottom of the hero. */
   padding-bottom: 72px;
+  container-type: inline-size; /* lets the headline size itself to this column */
 }
 
 /* Sized by width and height so the tape lands on the first screen of most laptops. */
 .title {
   font-size: clamp(56px, min(7.6vw, 11.5vh), 132px);
   line-height: 0.9;
+}
+
+/* Three set lines on wider screens: "Built with precision." / "Maintained" / "with care."
+   On phones the lines wrap naturally. */
+@media (min-width: 900px) {
+  /* "Built with precision." is about 7.1em wide: cap the size so it fits the column. */
+  .title {
+    font-size: min(clamp(56px, min(7.6vw, 11.5vh), 132px), 13.6cqi);
+  }
+  .line {
+    display: block;
+    white-space: nowrap;
+  }
+}
+
+/* Yellow blocks behind "Built with" and "care.", like marker on a plan.
+   On load they wipe in from the left, the first then the second, while the tape slides out. */
+.mark {
+  background: linear-gradient(var(--yellow), var(--yellow)) no-repeat 0 0 / 100% 100%;
+  color: var(--charcoal);
+  animation: sweep 0.7s var(--ease-out) 0.45s both;
+  padding: 0.02em 0.06em 0;
+  margin-inline: -0.06em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.line:last-child .mark {
+  animation-delay: 0.85s;
+}
+
+@keyframes sweep {
+  from {
+    background-size: 0% 100%;
+    color: var(--white);
+  }
+  35% {
+    color: var(--white);
+  }
+  to {
+    background-size: 100% 100%;
+    color: var(--charcoal);
+  }
 }
 
 .lede {

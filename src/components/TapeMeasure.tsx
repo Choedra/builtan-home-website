@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import styles from "./TapeMeasure.module.css";
 
-const marks = Array.from({ length: 32 }, (_, i) => (i === 0 ? "" : String(i * 10)));
+// The brand is printed where the 70 would be, like the maker's name on a real tape.
+const BRAND_AT = 7;
+const marks = Array.from({ length: 32 }, (_, i) => (i === 0 || i === BRAND_AT ? "" : String(i * 10)));
 
 // The page's one automatic animation: the blade slides out from the right edge,
 // carrying its hook to the left. It waits until the tape is on screen, so people

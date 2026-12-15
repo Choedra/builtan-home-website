@@ -1,0 +1,4 @@
+/* --p runs 0 to 1 with scroll. Each word fills over a short stretch after the one before it. */
+.fill[data-fill="on"] .word {
+  opacity: clamp(0.18, calc((var(--p) * (var(--n) + 4) - var(--i)) / 4), 1);
+}

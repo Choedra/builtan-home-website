@@ -106,7 +106,9 @@ export function QuoteForm() {
     <section id="contact" className="light">
       <div className={`container ${s.section} ${styles.layout}`}>
         <div className={styles.info}>
-          <h2 className="display display-section">Tell us about the job</h2>
+          <h2 className="display display-section">
+          <span className="reveal-line">Tell us about the job</span>
+        </h2>
           <p className={styles.lede}>
             Photos and rough measurements help us give you a faster, more accurate answer. Sending an enquiry
             doesn’t commit you to anything.

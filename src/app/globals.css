@@ -110,6 +110,23 @@ textarea {
   font-size: clamp(46px, 5.4vw, 80px);
 }
 
+/* Heading reveal (HeadingReveal.tsx): the text rises from behind the heading's bottom edge, once. */
+.reveal-line {
+  display: block;
+}
+h2[data-reveal] {
+  clip-path: inset(-0.5em -0.5em -0.12em -0.5em);
+}
+h2[data-reveal] .reveal-line {
+  transition:
+    transform 0.7s var(--ease-out),
+    opacity 0.7s var(--ease-out);
+}
+h2[data-reveal="wait"] .reveal-line {
+  transform: translateY(125%);
+  opacity: 0;
+}
+
 .light {
   background: var(--white);
   color: var(--charcoal);
